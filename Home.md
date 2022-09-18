@@ -9,4 +9,5 @@ It's just something small I made to get rid of the mess that is
 and to replace it with
 
 ```Log.Error("Failed to create window.", "ENGINE");```
+
 ```Log.Error(SDL_GetError(), "SDL2");```
